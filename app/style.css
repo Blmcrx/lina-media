@@ -1,0 +1,48 @@
+:root{--accent:#E0245E;--ink:#1a1a1f;--muted:#6b6b76;--bg:#f6f6f8;--card:#fff;--line:#e8e8ee;--ok:#1b9e5a;--warn:#d98a00;--err:#d0021b;--r:18px}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,"Noto Naskh Arabic",Arial,sans-serif;font-size:16px;line-height:1.5}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:#fff;border-bottom:1px solid var(--line)}
+.top h1{margin:0;font-size:20px;letter-spacing:.5px}.dot{color:var(--accent);font-size:12px}
+.badge{padding:4px 12px;border-radius:99px;font-weight:700;font-size:13px;background:#eee;color:var(--muted)}
+.badge.dry{background:#fff4d6;color:#8a5a00}.badge.live{background:var(--accent);color:#fff}
+main{max-width:720px;margin:0 auto;padding:14px 14px 110px}
+.tab{display:none}.tab.active{display:block}
+.tabbar{position:fixed;bottom:0;left:0;right:0;display:flex;background:#fff;border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);z-index:6}
+.tabbar button{flex:1;border:0;background:none;padding:8px 2px 10px;font-size:20px;color:var(--muted);display:flex;flex-direction:column;align-items:center;gap:0;min-height:58px;cursor:pointer}
+.tabbar button span{font-size:12px}.tabbar button.active{color:var(--accent);font-weight:700}
+.card{background:var(--card);border-radius:var(--r);padding:14px;margin:0 0 14px;box-shadow:0 1px 3px rgba(0,0,0,.05);border:1px solid var(--line)}
+.card h2{margin:0 0 10px;font-size:17px}.card h3{margin:0 0 8px;font-size:15px;color:var(--muted)}
+.card.err{border-color:var(--err);background:#fff5f5}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.item{display:flex;gap:12px}
+.thumb{width:84px;height:104px;border-radius:12px;object-fit:cover;background:#eee;flex:none}
+.thumb.sm{width:52px;height:64px;border-radius:10px}
+.grow{flex:1;min-width:0}
+.cap{white-space:pre-wrap;word-break:break-word;max-height:5.2em;overflow:hidden;color:#333}
+.meta{color:var(--muted);font-size:13px}
+.chip{display:inline-block;padding:2px 10px;border-radius:99px;font-size:12px;font-weight:700;background:#eee;color:#555}
+.chip.pending{background:#e8f0ff;color:#2457c5}.chip.published{background:#e3f6ec;color:var(--ok)}
+.chip.failed{background:#ffe3e6;color:var(--err)}.chip.dry_ok{background:#fff4d6;color:#8a5a00}
+.btn{border:0;border-radius:14px;padding:12px 16px;min-height:48px;font-size:16px;font-weight:700;background:var(--accent);color:#fff;cursor:pointer;font-family:inherit}
+.btn.sec{background:#f0f0f4;color:var(--ink)}.btn.danger{background:#fff;color:var(--err);border:1px solid var(--err)}
+.btn.sm{min-height:40px;padding:8px 12px;font-size:14px}.btn:disabled{opacity:.5}
+.btn.block{width:100%}
+label{display:block;font-size:14px;color:var(--muted);margin:10px 0 4px}
+input,select,textarea{width:100%;font:inherit;padding:12px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);min-height:48px}
+textarea{min-height:90px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--accent);outline-offset:0}
+.day{margin:16px 4px 6px;font-weight:700;color:var(--muted);font-size:14px}
+.err-text{color:var(--err);font-size:13px;word-break:break-word}
+.toast{position:fixed;top:64px;left:12px;right:12px;max-width:600px;margin:auto;z-index:20;padding:12px 16px;border-radius:14px;background:#1a1a1f;color:#fff;font-weight:600;box-shadow:0 6px 20px rgba(0,0,0,.2)}
+.toast.err{background:var(--err)}.toast.ok{background:var(--ok)}
+dialog{border:0;border-radius:20px;padding:18px;width:min(92vw,520px);max-height:90vh;overflow:auto;direction:rtl}
+dialog::backdrop{background:rgba(0,0,0,.45)}
+.empty{text-align:center;color:var(--muted);padding:18px}
+.pv{display:flex;gap:10px;align-items:flex-start;margin:8px 0;padding:8px;border:1px solid var(--line);border-radius:12px}
+.pv textarea{min-height:60px}
+.seg{display:flex;gap:8px}.seg label{flex:1;margin:0;padding:12px;border:1px solid var(--line);border-radius:12px;text-align:center;color:var(--ink);cursor:pointer}
+.seg input{display:none}.seg input:checked+span{color:var(--accent);font-weight:700}
+.seg label:has(input:checked){border-color:var(--accent);background:#fff0f5}
+a{color:var(--accent)}
+.ltr{direction:ltr;unicode-bidi:plaintext;text-align:left}
+@media(min-width:700px){.tabbar{max-width:720px;margin:auto;border-radius:20px 20px 0 0;border:1px solid var(--line)}}
