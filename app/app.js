@@ -11,13 +11,13 @@ const LS = {
 };
 const cfg = () => ({
   pat: LS.get("lina_pat").trim(),
-  owner: LS.get("lina_owner", "belamri006") || "belamri006",
+  owner: LS.get("lina_owner", "Blmcrx") || "Blmcrx",
   brain: LS.get("lina_brain", "lina-brain") || "lina-brain",
   media: LS.get("lina_media", "lina-media") || "lina-media",
 });
 const DEFAULT_SETTINGS = {
   mode: "dry", timezone: DEFAULT_TZ, post_time: "20:00", story_times: ["10:00", "14:00", "19:00"],
-  graph_version: "v23.0", media_base_url: "https://belamri006.github.io/lina-media/media/",
+  graph_version: "v23.0", media_base_url: "https://blmcrx.github.io/lina-media/media/",
 };
 const S = { settings: { ...DEFAULT_SETTINGS }, schedule: [], products: [], loaded: false, busy: false };
 const tz = () => S.settings.timezone || DEFAULT_TZ;
@@ -498,7 +498,7 @@ function renderSettings() {
   </div>`;
   $("#sSaveCfg").onclick = async () => {
     LS.set("lina_pat", $("#sPat").value.trim());
-    LS.set("lina_owner", $("#sOwner").value.trim() || "belamri006");
+    LS.set("lina_owner", $("#sOwner").value.trim() || "Blmcrx");
     LS.set("lina_brain", $("#sBrain").value.trim() || "lina-brain");
     LS.set("lina_media", $("#sMedia").value.trim() || "lina-media");
     if (!cfg().pat) return toast("حط الـ PAT", "err");
