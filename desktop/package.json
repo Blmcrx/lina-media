@@ -1,0 +1,38 @@
+{
+  "name": "lina-autopilot",
+  "productName": "Lina Autopilot",
+  "version": "1.0.0",
+  "description": "Lina Autopilot desktop app",
+  "main": "main.js",
+  "author": "blmcrx",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "start": "npm run copy-app && electron .",
+    "copy-app": "node scripts/copy-app.js",
+    "prebuild": "npm run copy-app",
+    "build": "electron-builder --win --publish never"
+  },
+  "devDependencies": {
+    "electron": "^40.0.0",
+    "electron-builder": "^26.0.0"
+  },
+  "build": {
+    "appId": "ma.blmcrx.lina",
+    "productName": "Lina Autopilot",
+    "files": ["main.js", "app/**"],
+    "directories": { "buildResources": "build", "output": "dist" },
+    "win": {
+      "target": [{ "target": "nsis", "arch": ["x64"] }],
+      "icon": "build/icon.png"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Lina Autopilot",
+      "artifactName": "Lina-Autopilot-Setup-${version}.exe"
+    }
+  }
+}
