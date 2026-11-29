@@ -1,0 +1,7 @@
+{
+  "appId": "ma.blmcrx.lina",
+  "appName": "Lina Autopilot",
+  "webDir": "www",
+  "android": { "allowMixedContent": false },
+  "server": { "androidScheme": "https" }
+}

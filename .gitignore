@@ -2,3 +2,6 @@
 desktop/node_modules
 desktop/dist
 desktop/app
+android-app/node_modules
+android-app/www
+android-app/android
